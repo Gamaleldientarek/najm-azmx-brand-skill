@@ -1,0 +1,121 @@
+/* Najm brand tokens, from the Figma variables of the Najm Brand Skill file (read 14 Dec 2026).
+   Primitives first, then the semantic Color layer, spacing, radius and type. One mode: Light. */
+:root {
+  /* Dark Green ramp (brand colour = 900) */
+  --najm-green-50: #F3F4F4;
+  --najm-green-100: #E1E5E4;
+  --najm-green-200: #C1C8C7;
+  --najm-green-300: #97A3A1;
+  --najm-green-400: #70817E;
+  --najm-green-500: #4D625E;
+  --najm-green-600: #324A46;
+  --najm-green-700: #1E3934;
+  --najm-green-800: #122E29;
+  --najm-green-900: #082520;
+  --najm-green-950: #051613;
+
+  /* Vivid Green ramp (accent = 400) */
+  --najm-vivid-50: #E8FDF5;
+  --najm-vivid-100: #CDFAE9;
+  --najm-vivid-200: #99F5D2;
+  --najm-vivid-300: #5CEFB7;
+  --najm-vivid-400: #1DE99B;
+  --najm-vivid-500: #18BF7F;
+  --najm-vivid-600: #139765;
+  --najm-vivid-700: #0D6946;
+  --najm-vivid-800: #09462E;
+
+  /* Neutrals */
+  --najm-ink: #111412;
+  --najm-muted: #5B635E;
+  --najm-card-grey: #ECECE9;
+  --najm-canvas: #F6F6F4;
+  --najm-white: #FFFFFF;
+  --najm-line: #DADDD9;
+
+  /* Official secondaries */
+  --najm-orange: #F05A28;
+  --najm-orange-dark: #C54A21;
+  --najm-gold: #F5A623;
+  --najm-gold-dark: #C9881D;
+  --najm-blue: #4D6FD4;
+  --najm-blue-dark: #3A539F;
+  --najm-blue-info: #5087A7;
+  --najm-red: #E63232;
+
+  /* Logo artwork only */
+  --najm-logo-green: #33835C;
+
+  /* Website-matching work only (najm.sa CSS, 4 Nov 2026) */
+  --najm-site-red: #D15D5D;
+  --najm-site-red-dark: #C5534D;
+  --najm-site-light-green: #5DC08D;
+  --najm-site-dark: #28282A;
+  --najm-site-grey: #555559;
+  --najm-site-grey-mid: #B1B3B3;
+  --najm-site-surface: #F3F3F3;
+  --najm-site-beige: #F2F3F2;
+  --najm-site-light: #FCFDFC;
+  --najm-site-light-2: #EBEFED;
+
+  /* Semantic: backgrounds */
+  --color-bg-canvas: var(--najm-canvas);
+  --color-bg-card: var(--najm-card-grey);
+  --color-bg-raised: var(--najm-white);
+  --color-bg-vivid: var(--najm-vivid-400);
+  --color-bg-vivid-soft: var(--najm-vivid-50);
+  --color-bg-brand: var(--najm-green-900);
+  --color-bg-deep: var(--najm-green-950);
+  --color-bg-ink: var(--najm-ink);
+  --color-bg-gold: var(--najm-gold);
+  --color-bg-blue: var(--najm-blue);
+  --color-bg-orange: var(--najm-orange);
+  --color-bg-red: var(--najm-red);
+  /* Semantic: text */
+  --color-text-primary: var(--najm-ink);
+  --color-text-muted: var(--najm-muted);
+  --color-text-brand: var(--najm-green-900);
+  --color-text-deep: var(--najm-green-900);
+  --color-text-vivid: var(--najm-vivid-400);   /* on dark surfaces only */
+  --color-text-on-dark: var(--najm-white);
+  /* Semantic: borders and icons */
+  --color-border-line: var(--najm-line);
+  --color-border-brand: var(--najm-green-900);
+  --color-border-vivid: var(--najm-vivid-400);
+  --color-border-ink: var(--najm-ink);
+  --color-icon-primary: var(--najm-ink);
+  --color-icon-on-dark: var(--najm-white);
+  --color-icon-brand: var(--najm-green-900);
+  --color-icon-vivid: var(--najm-vivid-400);
+  --color-icon-gold: var(--najm-gold-dark);
+  --color-logo-green: var(--najm-logo-green);
+  --color-logo-white: var(--najm-white);
+  /* Semantic: status (RAG dots) */
+  --color-status-red: var(--najm-red);
+  --color-status-amber: var(--najm-gold);
+  --color-status-green: var(--najm-vivid-400);
+
+  /* Spacing (the only allowed values) */
+  --spacing-4: 4px; --spacing-8: 8px; --spacing-16: 16px; --spacing-24: 24px; --spacing-32: 32px;
+  --spacing-48: 48px; --spacing-64: 64px; --spacing-96: 96px; --spacing-128: 128px;
+
+  /* Radius */
+  --radius-card-slide: 28px;
+  --radius-card-web: 20px;
+  --radius-a4: 12px;   /* 12 pt on A4 */
+  --radius-button: 12px;
+  --radius-full: 999px;
+
+  /* Type */
+  --font-family: "Noto Kufi Arabic", sans-serif;
+  --font-size-display: 120px;  /* Light 300 */
+  --font-size-h1: 80px;        /* Light 300 */
+  --font-size-stat: 96px;      /* Light 300 */
+  --font-size-value: 40px;     /* Light 300 */
+  --font-size-h2: 32px;        /* Medium 500 */
+  --font-size-body: 22px;      /* Regular 400 */
+  --font-size-agenda-title: 20px; /* Medium 500 */
+  --font-size-small: 16px;     /* Regular 400; Stat label Medium 500 */
+  --font-size-label: 14px;     /* Medium 500 */
+  --font-size-micro: 12px;     /* Regular 400 */
+}
