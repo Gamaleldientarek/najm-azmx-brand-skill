@@ -13,11 +13,25 @@ Source of truth: the Figma file **Najm Brand Skill** (pages Spec, Logo, Componen
 
 ## Install
 
+**Option 1, no Node needed (Mac, Linux, WSL):**
+
 ```bash
-npx skills@latest add Gamaleldientarek/najm-azmx-brand-skill
+curl -fsSL https://raw.githubusercontent.com/Gamaleldientarek/najm-azmx-brand-skill/main/install.sh | bash
 ```
 
-Or copy `najm-brand/` and `najm-glow-imagery/` into `~/.claude/skills/`.
+It copies both skills into `~/.claude/skills/`. Run it again to update.
+
+**Option 2, the skills CLI (needs Node 22 or later):**
+
+```bash
+npx skills@latest add Gamaleldientarek/najm-azmx-brand-skill -g -y
+```
+
+If it ends with `Map.groupBy is not a function`, your Node is too old. Check with `node -v`, then update Node (`brew upgrade node`, or nodejs.org) or use option 1.
+
+**Option 3, by hand:** download the repo and copy `najm-brand/` and `najm-glow-imagery/` into `~/.claude/skills/`.
+
+Restart Claude Code after installing.
 
 ## Rules in one breath
 
