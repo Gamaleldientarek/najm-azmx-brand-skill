@@ -7,7 +7,7 @@ description: "Make the Najm Glow imagery for covers, section dividers and at mos
 
 Use this when a Najm deck or report needs an expressive image for a cover or a section divider: an image that carries a meaning (trust, verification, mobility, speed, data) or a big number, not a literal photo. It replaces the pixel / dither imagery style (najm-dither-imagery), which is no longer used.
 
-**Always read `najm-brand` alongside this skill.** Colours, typeface, logo, layout and components all come from najm-brand and are not changed here. This skill only defines how the image itself looks. Source: the Figma file "Najm Brand Skill", frames "Najm Glow Imagery Spec" and "Najm Imagery — Glow style", read 14 Dec 2026.
+**Always read `najm-brand` alongside this skill.** Colours, typeface, logo, layout and components all come from najm-brand and are not changed here. This skill only defines how the image itself looks. Designed by **Mohamed Wabur**. Source: his Figma file "Najm Brand Skill", frames "Najm Glow Imagery Spec" and "Najm Imagery — Glow style", read 14 Dec 2026.
 
 **Approved exception to najm-brand.** The guardrails there forbid glows, gradients behind text, dark glow aesthetics and colour imagery. For this imagery style only, glow, rim light, mesh gradient and blur are allowed inside the image zone of covers and section dividers. Everywhere else najm-brand rules apply unchanged.
 

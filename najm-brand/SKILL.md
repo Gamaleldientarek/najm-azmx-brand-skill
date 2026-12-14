@@ -7,7 +7,7 @@ description: "Apply the Najm brand system to Najm deliverables produced by AZM X
 
 Najm (نجم) is the Saudi body for accident documentation, verified accident records and insurer integration. This skill encodes a presentation and document system for Najm deliverables produced by AZM X.
 
-**Status: v1.0.** Colours and typeface are official (Najm presentation template v2, 8 Nov 2026). Layout, components and logo are unchanged from the earlier draft. Source of truth: the Figma file "Najm Brand Skill" (pages Spec, Logo, Components, Imagery & Backgrounds), read in full 14 Dec 2026. Najm is mid-rebrand (new guidelines due around programme week 13): when they land, they replace this.
+**Status: v1.0.** Colours and typeface are official (Najm presentation template v2, 8 Nov 2026). Layout, components and logo are unchanged from the earlier draft. Designed by **Mohamed Wabur**. Source of truth: his Figma file "Najm Brand Skill" (pages Spec, Logo, Components, Imagery & Backgrounds), read in full 14 Dec 2026. Najm is mid-rebrand (new guidelines due around programme week 13): when they land, they replace this.
 
 **One-line ethos:** light canvas, rounded bento blocks, one brand green, monochrome imagery on content slides, dark glow imagery on covers and section dividers, big light-weight headlines. **Structure is the decoration.**
 
